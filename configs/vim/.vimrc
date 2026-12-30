@@ -8,6 +8,9 @@ set nocompatible
 set noerrorbells
 set visualbell
 
+" Show line numbers. 
+set number
+
 " We want to always show the status line at the bottom of the pane.
 " It should show (upto 50 chars of) the filename, modified (or, read-only) status.
 " In the right corner, show the file type, row, col number and percent thru the file.
